@@ -1,0 +1,150 @@
+
+.
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    /* display:flex;
+    justify-content:center;
+    align-items:center;
+    /* height:100vh; */
+    background:#161b24; */
+}
+
+.navbar{
+    position:relative;
+    padding:15px 20px;
+    background:rgba(255,255,255,.05);
+    border-radius:60px;
+    backdrop-filter:blur(15px);
+    border:.5px solid rgba(255,255,255,.4);
+    box-shadow:0 15px 35px rgba(0,0,0,.5);
+}
+
+.navbar ul{
+    display:flex;
+    gap:270px;
+    list-style:none;
+}
+
+.navbar ul li{
+    position:relative;
+}
+
+.navbar ul li a{
+    position:relative;
+    display:block;
+    padding:14px 30px;
+    color:#fff;
+    text-decoration:none;
+    border-radius:40px;
+    font-size:18px;
+    font-weight:600;
+    transition:.4s;
+}
+
+.navbar ul li a:hover{
+    color:#000;
+    background:#2ee7ff;
+    box-shadow:
+    0 0 10px #2ee7ff,
+    0 0 25px #2ee7ff,
+    0 0 50px #2ee7ff;
+}
+
+.navbar ul li a.active{
+    color:#000;
+    background:#2ee7ff;
+    box-shadow:
+    0 0 10px #2ee7ff,
+    0 0 25px #2ee7ff,
+    0 0 50px #2ee7ff;
+}
+
+
+
+/* navbar{
+
+    position: relative;
+    padding: 15px 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 60px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+    border: 0.5px solid #ccc;
+      background-color: black;
+      
+}
+
+ul{
+    display: flex;
+    list-style-type: none;
+  
+
+}
+
+li,a{
+
+    width: 450px;
+    font-family: sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    color: #ccc;
+} */
+.parent{
+
+display: flex;
+align-items: center;
+justify-content: center;
+justify-content: space-around;
+height: 100vh;
+
+
+}
+.child{
+    width: 400px;
+    height: 400px;
+    border: 1px solid black ;
+   border-bottom-style: dotted;
+  border-top-color: blue;
+    
+}
+.child>img{
+
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+
+
+
+}
+
+table,td{
+
+border: 1px solid black;
+width: 400px;
+height: 20px;
+align-items: center;
+text-align: center;
+border-collapse: collapse;
+background-color: rgb(174, 174, 197);
+
+
+
+}
+
+
+.circle{
+    width: 500px;
+    height: 500px;
+    border-radius: 250%;
+    border: 1px solid black;
+    overflow: scroll;
+    background-color: g

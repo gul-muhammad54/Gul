@@ -1,0 +1,43 @@
+
+
+
+
+
+.container{
+    display: flex;
+    
+}
+
+.row{
+    justify-content: space-around;
+    display: flex;
+    /* border: 1px solid black; */
+}
+.col{
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    border: 1px solid black;
+}
+
+
+
+
+
+
+
+
+
+.btn{
+
+    width: 100px;
+    height: 50px;
+    border-radius: 20px;
+
+    background-color: blue;
+    color: aliceblue;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}

@@ -1,0 +1,29 @@
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+.row{
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+.col{
+  width: 400px;
+  height: 400px;
+  background-color: #e5e7eb;
+  border: 0px solid #e5e7eb;
+  border-radius: 20px;
+  box-shadow: 8px 8px 16px 0px rgba(209, 213, 219, 0.8),
+    -8px -8px 16px 0px rgba(255, 255, 255, 0.9);
+ 
+}
+
+
